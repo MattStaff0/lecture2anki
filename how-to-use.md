@@ -10,7 +10,7 @@ Before launching the UI, make sure these are running:
 ## Starting the UI
 
 ```bash
-cd ~/Desktop/flashcard_lecture
+cd lecture2anki  # the folder you cloned during Quick Start in the README
 source venv/bin/activate
 lecture2anki web
 ```
