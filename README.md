@@ -1,10 +1,10 @@
 # Lecture2Anki
 
-> Turn your lectures into Anki flashcards automatically — 100% local, no cloud APIs.
+> Turn your lectures into Anki flashcards automatically: 100% local, no cloud APIs.
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 
 Record your lectures, get AI-generated flashcards organized by course and exam. Everything runs locally on your machine — your data never leaves your laptop.
 
@@ -198,7 +198,7 @@ lecture2anki/
 │   ├── web.py             # FastAPI web app + background jobs
 │   ├── web_static/        # HTML/CSS/JS frontend
 │   └── cli.py             # Click CLI
-├── tests/                 # Test suite (103 tests)
+├── tests/                 # Test suite
 ├── claude.md              # AI assistant context
 ├── .env.example           # Configuration template
 └── pyproject.toml         # Project config
@@ -275,11 +275,11 @@ lecture2anki web
 
 ## License
 
-MIT — do whatever you want with it.
+MIT. See [LICENSE](LICENSE).
 
 ## Acknowledgments
 
-- [faster-whisper](https://github.com/guillaumekln/faster-whisper) — Fast Whisper inference
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper) — Fast Whisper inference
 - [Ollama](https://ollama.ai) — Local LLM runtime
 - [AnkiConnect](https://github.com/FooSoft/anki-connect) — Anki API
 - [FastAPI](https://fastapi.tiangolo.com/) — Web framework
